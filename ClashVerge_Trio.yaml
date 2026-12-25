@@ -218,6 +218,22 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Star.png
 
 rule-providers:
+  USAPP:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: https://raw.githubusercontent.com/aplgthb/moyu/QX-rule/USAPP.yaml
+    path: ./ruleset/USAPP.yaml
+
+  HKAPP:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: https://raw.githubusercontent.com/aplgthb/moyu/QX-rule/HKAPP.yaml
+    path: ./ruleset/HKAPP.yaml
+
   WeChat:
     type: http
     behavior: classical
@@ -283,6 +299,10 @@ rule-providers:
     path: ./ruleset/Lan.yaml
 
 rules:
+  # 自定义应用分流（置顶，优先于 GlobalMedia / ProxyLite）
+  - RULE-SET,USAPP,USAPP
+  - RULE-SET,HKAPP,HKAPP
+
   # 自定义直连与关键词（对齐 QuantumultX_261223.conf）
   - DOMAIN,ad.12306.cn,DIRECT
   - DOMAIN,sdkapp.uve.weibo.com,DIRECT

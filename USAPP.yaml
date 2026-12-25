@@ -1,0 +1,17 @@
+# NAME: USAPP (aligned with QuantumultX_261223.conf -> USAPP.list)
+# REPO: https://github.com/aplgthb/moyu/tree/QX-rule
+# FORMAT: Clash/Mihomo classical rule-provider
+# 增删规则格式说明：
+#   DOMAIN,完整域名          (对应 QX 的 HOST)
+#   DOMAIN-SUFFIX,主域名     (对应 QX 的 HOST-SUFFIX)
+#   DOMAIN-KEYWORD,关键词    (对应 QX 的 HOST-KEYWORD)
+#   注意：末尾不要加策略名（如 ,Google 或 ,USAPP）
+
+payload:
+  - DOMAIN-KEYWORD,google
+  - DOMAIN-KEYWORD,gmail
+  - DOMAIN,notebooklm.google.com
+  - DOMAIN,gemini.google.com
+  - DOMAIN,aistudio.google.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,openai.com

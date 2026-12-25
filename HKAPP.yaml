@@ -1,0 +1,35 @@
+# NAME: HKAPP (aligned with QuantumultX_261223.conf -> HKAPP.list)
+# REPO: https://github.com/aplgthb/moyu/tree/QX-rule
+# FORMAT: Clash/Mihomo classical rule-provider
+# 增删规则格式说明：
+#   DOMAIN,完整域名          (对应 QX 的 HOST)
+#   DOMAIN-SUFFIX,主域名     (对应 QX 的 HOST-SUFFIX)
+#   DOMAIN-KEYWORD,关键词    (对应 QX 的 HOST-KEYWORD)
+#   注意：末尾不要加策略名（如 ,YouTube 或 ,HKAPP）
+
+payload:
+  # LinkedIn
+  - DOMAIN-SUFFIX,linkedin.com
+  - DOMAIN-KEYWORD,linkedin
+
+  # YouTube
+  - DOMAIN-SUFFIX,youtube.com
+  - DOMAIN-SUFFIX,youtube.com.hk
+  - DOMAIN-SUFFIX,youtube.hk
+  - DOMAIN-KEYWORD,youtube
+
+  # WhatsApp
+  - DOMAIN-SUFFIX,whatsapp.biz
+  - DOMAIN-SUFFIX,whatsapp.com
+  - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-KEYWORD,whatsapp
+
+  # Perplexity
+  - DOMAIN-SUFFIX,perplexity.ai
+  - DOMAIN-KEYWORD,perplexity
+
+  # Copilot
+  - DOMAIN-KEYWORD,copilot
+
+  # POE
+  - DOMAIN-SUFFIX,poe.ai
