@@ -24,9 +24,8 @@ payload:
   - DOMAIN-SUFFIX,whatsapp.net
   - DOMAIN-KEYWORD,whatsapp
 
-  # Workbuddy/Codebuddy
+  # Workbuddy
   - DOMAIN-SUFFIX,workbuddy.ai
-  - DOMAIN-SUFFIX,codebuddy.ai
   
   # Perplexity
   - DOMAIN-SUFFIX,perplexity.ai
